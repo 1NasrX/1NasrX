@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I'm Nasr, a computer engineering student.
+I like to create programms that help me understand how things work under the hood.
+Fun facts :
+My favourite anime is JJK.
+I like motorcycle.
