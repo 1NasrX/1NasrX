@@ -16,6 +16,7 @@ Here are some ideas to get you started:
 -->
 I'm Nasr, a computer engineering student.<br>
 I like to create programms that help me understand how things work under the hood.
+
 **🌀Fun facts:**
-My favourite anime is JJK.
-I like motorcycle.
+-My favourite anime is JJK.
+-I like motorcycle.
